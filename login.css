@@ -1,0 +1,67 @@
+body {
+    background: url('Image/imagetest1.png');
+
+
+
+    /* offline image  */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+}
+
+.box {
+    height: 500px;
+    width: 450px;
+    /* transparemntn ke liye  */
+    /* background-color: transparent; */
+
+    background-color: blanchedalmond;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px black;
+    position: absolute;
+    top: 50%;
+    left: 30%;
+    transform: translate(-50%, -50%);
+
+}
+
+.fa-instagram {
+    /* background: linear-gradient(#833ab4, #e1306c, #fcaf45);
+    color: white;
+    font-size: 25px; */
+
+     background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+    -webkit-background-clip: text;
+    /* Also define standard property for compatibility */
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    font-size: 30px;
+    /* change this to change the size*/
+}
+
+.fa-facebook{
+    color: blue;
+    font-size: 25px;
+    size: 30px;
+}
+.fa-square-x-twitter{
+    background-color: transparent;
+    font-size: 25px;
+    color: black;
+}
+.box p a{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    text-decoration: none;
+    color: black;
+}
+.box p a:hover{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    text-decoration: underline;
+    color: blue;
+}
